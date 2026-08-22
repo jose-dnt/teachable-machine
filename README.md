@@ -22,7 +22,7 @@ O modelo foi treinado com imagens coletadas para esta atividade e depois testado
 
 ## 3. Origem dos dados
 
-Os dados foram **gravados/coletados pelo próprio autor utilizando a webcam no Teachable Machine**.
+Os dados foram coletados de um dataset do Kaggle.
 
 Foram utilizados exemplos das duas classes, buscando variar posição, distância, iluminação e enquadramento para aumentar a diversidade do conjunto de treinamento.
 
