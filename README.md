@@ -27,8 +27,8 @@ Os dados foram **gravados/coletados pelo próprio autor utilizando a webcam no T
 Foram utilizados exemplos das duas classes, buscando variar posição, distância, iluminação e enquadramento para aumentar a diversidade do conjunto de treinamento.
 
 **Quantidade de exemplos:**
-- Fumante: [COLOQUE A QUANTIDADE]
-- Não fumante: [COLOQUE A QUANTIDADE]
+- Fumante: 358
+- Não fumante: 358
 
 ## 4. Treinamento
 
@@ -44,7 +44,7 @@ Depois do treinamento, o modelo foi testado com imagens que não faziam parte do
 
 **Teachable Machine / TensorFlow.js:**
 
-[COLE AQUI O LINK GERADO PELO TEACHABLE MACHINE]
+https://teachablemachine.withgoogle.com/models/O2ZxDmz10/
 
 ## 6. Aplicação
 
@@ -80,8 +80,8 @@ As evidências da atividade devem ser adicionadas nesta pasta:
 Foram realizados testes com imagens novas para verificar se o modelo conseguia diferenciar as duas classes.
 
 **Resultado observado:**
-- Fumante: [DESCREVA O RESULTADO]
-- Não fumante: [DESCREVA O RESULTADO]
+- Fumante: Conseguiu identificar sem muitos problemas
+- Não fumante: Também conseguiu identificar sem muitos problemas
 
 ## 10. Reflexão
 
